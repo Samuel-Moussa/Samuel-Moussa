@@ -12,7 +12,6 @@
 **Projects**
 
 - [Vortex-UVM-GP](https://github.com/Samuel-Moussa/Vortex-UVM-GP): complete UVM 1.2 environment for the open-source Vortex RISC-V GPGPU, with a SimX golden model over DPI-C, per-lane lockstep and SIMT functional coverage
-- [vortex-uvm-gp-rtl](https://github.com/Samuel-Moussa/vortex-uvm-gp-rtl): the Vortex RTL fork used by the UVM-GP project
 - [IC_SAM_CovViz_Tool](https://github.com/Samuel-Moussa/IC_SAM_CovViz_Tool): zero-dependency QuestaSim coverage report visualizer in a single HTML file
 
 **Find me**
