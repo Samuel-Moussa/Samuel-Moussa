@@ -9,10 +9,9 @@
 
 **Paper:** [SIMT-Aware Lockstep Verification and Functional-Coverage Closure Methodology for an Open-Source RISC-V GPGPU](https://arxiv.org/abs/2609.13311) (arXiv, first author)
 
-**Projects**
+**Graduation Project**
 
 - [Vortex-UVM-GP](https://github.com/Samuel-Moussa/Vortex-UVM-GP): complete UVM 1.2 environment for the open-source Vortex RISC-V GPGPU, with a SimX golden model over DPI-C, per-lane lockstep and SIMT functional coverage
-- [IC_SAM_CovViz_Tool](https://github.com/Samuel-Moussa/IC_SAM_CovViz_Tool): zero-dependency QuestaSim coverage report visualizer in a single HTML file
 
 **Find me**
 
